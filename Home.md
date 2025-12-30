@@ -6,9 +6,17 @@
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
-* What is a message broker?
+* What is a [message broker](https://en.wikipedia.org/wiki/Message_broker)?
   - Used for asynchronous processing 
-  - Used tool is [Apache ActiveMQ](https://en.wikipedia.org/wiki/Apache_ActiveMQ)
+  - Used tool is [ActiveMQ](https://en.wikipedia.org/wiki/Apache_ActiveMQ)
+
+* What are the messaging models?
+  - Point-to-Point model
+    - implemented as a [queue](https://en.wikipedia.org/wiki/Message_queue) => 1 producer : 1 consumer
+  - [Publish-Subscribe model](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
+    - implemented as a topic => 1 publisher : m subscriber(s)
+
+* What is the [JMS](https://en.wikipedia.org/wiki/Jakarta_Messaging)?
 
 ***
 ***
