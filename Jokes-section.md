@@ -1,3 +1,7 @@
+![consumer-group-kafka](https://github.com/user-attachments/assets/f5debd19-766f-4289-b2dc-67db1b7f5614)
+
+![exchanges-topic-fanout-direct](https://github.com/user-attachments/assets/1dcc449d-7277-45d9-8417-7fd1265ee575)
+
 ![hp-soa-ref-arch](https://github.com/user-attachments/assets/dd09824b-a0cf-4fc2-8d97-70dc8d9d479b)
 
 ![Pg-67-2](https://github.com/user-attachments/assets/4bc43558-e72e-497d-8d63-25eb27d108b8)
