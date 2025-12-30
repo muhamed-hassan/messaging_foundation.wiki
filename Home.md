@@ -19,6 +19,12 @@
 * What is the [JMS](https://en.wikipedia.org/wiki/Jakarta_Messaging)?
 
 ***
+
+# Examples:
+
+* [Example on using a queue](https://github.com/muhamed-hassan/messaging-poc)
+
+***
 ***
 
 ![500237565-79134173-2e0e-4f3e-83d0-a98ba06b3292](https://github.com/user-attachments/assets/9085fb35-e757-49c9-bf60-7a0927713476)
