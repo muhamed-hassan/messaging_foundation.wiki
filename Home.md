@@ -22,7 +22,7 @@
 
 # Examples:
 
-* [Example on using a queue](https://github.com/muhamed-hassan/messaging-poc-using-a-queue)
+* [Queue usage example](https://github.com/muhamed-hassan/messaging-poc-using-a-queue)
 
 ***
 ***
