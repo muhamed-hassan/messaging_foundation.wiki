@@ -1,6 +1,6 @@
 # Point-to-Point model:
 
-![Point-to-Point model](https://github.com/user-attachments/assets/12e31d3a-6468-484b-a6f2-66b1f5b8360b)
+![Point-to-Point model](https://github.com/user-attachments/assets/58b1d3b3-05eb-40d9-89b7-58af4a5257d9)
 
 ***
 
