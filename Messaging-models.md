@@ -19,3 +19,13 @@ The Publish-Subscribe (Pub/Sub) model is an asynchronous messaging pattern where
 * **Message broker / Event bus**: The intermediary system that receives messages from publishers and routes them to the correct subscribers.
 
 * **Message**: The data or event being transmitted.
+
+### How it works:
+
+* **Subscription**: Subscribers connect to the message broker and subscribe to the topics they are interested in.
+
+* **Publishing**: A publisher sends a message to a specific topic on the broker, without knowing which (if any) subscribers are listening.
+
+* **Routing**: The broker receives the message and delivers a copy to all subscribers that have registered for that topic.
+
+* **Consumption**: Subscribers process the message independently. 
