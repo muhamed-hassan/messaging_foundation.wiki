@@ -32,8 +32,6 @@ The Publish-Subscribe (Pub/Sub) model is an asynchronous messaging pattern where
 
 ![publish-subscribe](https://github.com/user-attachments/assets/22bbfb31-3e5e-4081-8fe6-55f04e774cf8)
 
-![image6](https://github.com/user-attachments/assets/cb82418e-e10f-4fcd-8da7-e8db2b56f1f7)
-
 ![image5](https://github.com/user-attachments/assets/9d00e9a0-3a80-4066-90ca-eb15905f902d)
 
 
