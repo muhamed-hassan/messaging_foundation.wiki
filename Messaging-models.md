@@ -2,6 +2,8 @@
 
 ![Point-to-Point model](https://github.com/user-attachments/assets/58b1d3b3-05eb-40d9-89b7-58af4a5257d9)
 
+![wp-message-broker-example-1](https://github.com/user-attachments/assets/5de901b7-4c74-4b8c-b9d1-0b93d7a07bb8)
+
 ***
 ***
 ***
