@@ -11,9 +11,9 @@
   - Used tool is [ActiveMQ](https://en.wikipedia.org/wiki/Apache_ActiveMQ)
 
 * What are the messaging models?
-  - Point-to-Point model
-    - implemented as a [queue](https://en.wikipedia.org/wiki/Message_queue) => 1 producer : 1 consumer
-  - [Publish-Subscribe model](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
+  - [Point-to-Point model](https://github.com/muhamed-hassan/messaging_foundation/wiki/Messaging-models#point-to-point-model)
+    - implemented as a queue => 1 producer : 1 consumer
+  - [Publish-Subscribe model](https://github.com/muhamed-hassan/messaging_foundation/wiki/Messaging-models#publish-subscribe-model)
     - implemented as a topic => 1 publisher : m subscriber(s)
 
 * What is the [JMS](https://en.wikipedia.org/wiki/Jakarta_Messaging)?
