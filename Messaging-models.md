@@ -3,6 +3,9 @@
 ![Point-to-Point model](https://github.com/user-attachments/assets/58b1d3b3-05eb-40d9-89b7-58af4a5257d9)
 
 ***
+***
+***
+***
 
 # Publish-Subscribe model:
 
@@ -29,6 +32,8 @@ The Publish-Subscribe (Pub/Sub) model is an asynchronous messaging pattern where
 * **Routing**: The broker receives the message and delivers a copy to all subscribers that have registered for that topic.
 
 * **Consumption**: Subscribers process the message independently. 
+
+***
 
 ![publish-subscribe](https://github.com/user-attachments/assets/22bbfb31-3e5e-4081-8fe6-55f04e774cf8)
 
