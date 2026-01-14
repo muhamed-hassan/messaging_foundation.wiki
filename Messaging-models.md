@@ -5,3 +5,5 @@
 ***
 
 # Publish-Subscribe model:
+
+The Publish-Subscribe (Pub/Sub) model is an asynchronous messaging pattern where publishers send messages (events) to a central broker (or event bus) without knowing the recipients, categorizing them by topic, while subscribers register interest in specific topics and receive relevant messages from the broker.
