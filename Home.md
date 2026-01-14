@@ -12,9 +12,11 @@
 
 * What are the messaging models?
   - [Point-to-Point model](https://github.com/muhamed-hassan/messaging_foundation/wiki/Messaging-models#point-to-point-model)
-    - implemented as a queue => 1 producer : 1 consumer
+    - implemented as a queue 
+      - **1 producer** (deployed on a separate machine as a part of an app) **`->`** **1 queue** (installed on a separate machine as a part of a message broker capabilities) **`->`** **1 consumer** (deployed on a separate machine as a part of an app)
   - [Publish-Subscribe model](https://github.com/muhamed-hassan/messaging_foundation/wiki/Messaging-models#publish-subscribe-model)
-    - implemented as a topic => 1 publisher : m subscriber(s)
+    - implemented as a topic
+      - **1 publisher** (deployed on a separate machine as a part of an app) **`->`** **1 topic** (installed on a separate machine as a part of a message broker capabilities) **`->`** **m subscriber(s)** (can be deployed on multiple machines as a part of an app based on business need)
 
 * What is the [JMS](https://en.wikipedia.org/wiki/Jakarta_Messaging)?
 
